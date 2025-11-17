@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAS 16: IAG's Asset Lifecycle Flowchart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Palette: Brilliant Blues (#00429E, #476CB2, #7998C5, #ABC8D7) -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Tailwind gray-50 */
+        }
+        .flowchart-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .flow-box {
+            background-color: #ffffff;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border-left: 5px solid #00429E; /* Màu xanh đậm nhất */
+            padding: 1rem 1.5rem;
+            width: 90%;
+            max-width: 600px;
+            position: relative;
+        }
+        .flow-box-choice {
+            background-color: #E0F7FA; /* Màu xanh lá nhạt */
+            border-left: 5px solid #007A9E; /* Màu xanh mòng két */
+            color: #004D61;
+        }
+        .flow-box-policy {
+            background-color: #fffbeb; /* Màu vàng nhạt */
+            border-left: 5px solid #D97706; /* Màu vàng đậm */
+            color: #78350F;
+        }
+        .flow-box h3 {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: #00429E;
+        }
+        .flow-box-choice h3 {
+            color: #007A9E;
+        }
+        .flow-box-policy h3 {
+            color: #B45309;
+        }
+        .flow-arrow {
+            font-size: 2rem;
+            color: #9ca3af; /* gray-400 */
+            line-height: 1.5;
+            margin: 0.25rem 0;
+            font-weight: 300;
+        }
+        .flow-label {
+            position: absolute;
+            left: -3.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #00429E;
+            color: white;
+            font-weight: 600;
+            border-radius: 50%;
+            width: 2rem;
+            height: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid #f8fafc;
+        }
+    </style>
+</head>
+<body class="py-12">
+
+    <div class="container mx-auto p-4 md:p-10 max-w-5xl">
+        <h1 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-4">IAS 16: IAG's Asset Lifecycle Flowchart</h1>
+        <p class="text-lg text-center text-gray-600 mb-12">How IAG accounts for Property, Plant and Equipment (like aircraft) from start to finish.</p>
+
+        <div class="flowchart-container">
+            
+            <!-- 1. Recognition -->
+            <div class="flow-box">
+                <span class="flow-label">1</span>
+                <h3>Initial Recognition</h3>
+                <p class="text-gray-700 mt-1">An asset is recognised on the Balance Sheet when:
+                    <ul class="list-disc list-inside mt-2">
+                        <li>It is probable future economic benefits will flow to IAG.</li>
+                        <li>The cost of the asset can be measured reliably.</li>
+                    </ul>
+                </p>
+            </div>
+            
+            <div class="flow-arrow">↓</div>
+
+            <!-- 2. Measurement at Cost -->
+            <div class="flow-box">
+                <span class="flow-label">2</span>
+                <h3>Initial Measurement: At Cost</h3>
+                <p class="text-gray-700 mt-1">The asset is first recorded at its "Cost", which includes:</p>
+                <ul class="list-disc list-inside mt-2">
+                    <li>Purchase price (minus any manufacturer credits).</li>
+                    <li>Import duties and other non-refundable taxes.</li>
+                    <li><strong class="text-gray-900">IAG Policy:</strong> Capitalised interest on pre-delivery payments (PDPs) for aircraft under construction (per IAS 23).¹</li>
+                </ul>
+            </div>
+
+            <div class="flow-arrow">↓</div>
+
+            <!-- 3. Subsequent Measurement -->
+            <div class="flow-box flow-box-choice">
+                <span class="flow-label" style="background-color: #007A9E;">3</span>
+                <h3>Subsequent Measurement (IAS 16 Policy Choice)</h3>
+                <p class="text-gray-700 mt-1">IAS 16 allows two models. A company must choose one:</p>
+                <ul class="list-disc list-inside mt-2">
+                    <li><strong>Cost Model:</strong> Cost - Accumulated Depreciation</li>
+                    <li><strong>Revaluation Model:</strong> Fair Value - Subsequent Depreciation</li>
+                </ul>
+            </div>
+            
+            <div class="flow-arrow">↓</div>
+
+            <!-- 4. IAG's Choice -->
+            <div class="flow-box flow-box-policy">
+                <span class="flow-label" style="background-color: #D97706;">4</span>
+                <h3>IAG's Chosen Policy: COST MODEL</h3>
+                <p class="text-gray-700 mt-1">IAG carries all its PPE, including its fleet, at the **Cost Model**.¹</p>
+                <p class="text-gray-700 mt-2"><strong>Result:</strong> The asset is now carried at: <br>
+                <span class="font-semibold">Cost - Accumulated Depreciation - Accumulated Impairment</span>
+                </p>
+                <p class="text-xs text-amber-700 mt-2">(Note: This is a conservative choice. Competitor Air France-KLM uses the Revaluation Model, which makes their assets appear more valuable in 2024.)</p>
+            </div>
+            
+            <div class="flow-arrow">↓</div>
+
+            <!-- 5. Depreciation -->
+            <div class="flow-box">
+                <span class="flow-label">5</span>
+                <h3>Depreciation</h3>
+                <p class="text-gray-700 mt-1">The asset's cost is depreciated over its useful life using the **Straight-Line Method**.¹</p>
+                <ul class="list-disc list-inside mt-2">
+                    <li><strong>Residual Value:</strong> Up to 5% of cost.</li>
+                    <li><strong>Useful Life (Fleet):</strong>
+                        <ul class="list-none list-inside ml-4">
+                            <li><strong>Long-haul Aircraft:</strong> 23 to 29 years</li>
+                            <li><strong>Short-haul Aircraft:</strong> 23 years</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="flow-arrow">↓</div>
+
+            <!-- 6. Component Accounting -->
+            <div class="flow-box flow-box-policy">
+                <span class="flow-label" style="background-color: #D97706;">6</span>
+                <h3>IAG's Key Policy: COMPONENT ACCOUNTING</h3>
+                <p class="text-gray-700 mt-1">IAG disaggregates (breaks down) complex assets like aircraft into separate components:</p>
+                <ul class="list-disc list-inside mt-2">
+                    <li><strong>Airframe:</strong> Depreciated over 23-29 years.</li>
+                    <li><strong>Engines:</strong> Depreciated over their own useful life.</li>
+                    <li><strong>Cabin Interiors:</strong> Depreciated over ~12 years.¹</li>
+                </ul>
+                <p class="text-gray-700 mt-2">When a **Major Overhaul** occurs, its cost is **capitalised** as a new component, and the old component is derecognised.</p>
+            </div>
+            
+            <div class="flow-arrow">↓</div>
+
+            <!-- 7. Derecognition -->
+            <div class="flow-box">
+                <span class="flow-label">7</span>
+                <h3>Derecognition (Disposal)</h3>
+                <p class="text-gray-700 mt-1">When an asset is sold or scrapped:</p>
+                <ul class="list-disc list-inside mt-2">
+                    <li>The asset is removed from the Balance Sheet.</li>
+                    <li>A **Gain or Loss** is recognised in the Profit & Loss.</li>
+                    <li>(Gain/Loss = Sale Proceeds vs. Net Book Value at time of sale)</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <footer class="text-center mt-12 text-sm text-gray-500">
+            <p>¹ Source: IAG Annual Report 2024, Note 2 (Accounting policies, p. 222) and Note 13 (PPE, p. 248).</p>
+        </footer>
+    </div>
+
+</body>
+</html>
